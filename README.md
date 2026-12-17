@@ -24,7 +24,6 @@ Role:
 Location:
   India 🇮🇳
 
-
   
 Frontend:
   - HTML5
