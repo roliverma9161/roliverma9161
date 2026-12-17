@@ -29,7 +29,6 @@ Location:
 
 
 
-
   
 Frontend:
   - HTML5
