@@ -25,7 +25,6 @@ Location:
   India 🇮🇳
 
 
-
   
 Frontend:
   - HTML5
