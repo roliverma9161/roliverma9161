@@ -33,7 +33,6 @@ Frontend:
   - Tailwind CSS
   - Bootstrap
 
-
 Backend:
   - Node.js 
   - Express.js
